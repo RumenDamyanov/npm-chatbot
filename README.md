@@ -22,8 +22,8 @@ chatbot library:
 - 🔷 **[go-chatbot](https://github.com/RumenDamyanov/go-chatbot)** - Go
   implementation
 
-These are the chatbot packages for TypeScript, PHP, and Go. Check each
-package's own README for the methods it currently exposes.
+These are the chatbot packages for TypeScript, PHP, and Go. Check each package's
+own README for the methods it currently exposes.
 
 ---
 
@@ -756,17 +756,18 @@ app.listen(3000, () => {
 
 ### Default models
 
-These are the names the package uses when a config omits `model`. Older ids still work when you set them explicitly.
+These are the names the package uses when a config omits `model`. Older ids
+still work when you set them explicitly.
 
-| Provider | Default model |
-| --- | --- |
-| OpenAI | `gpt-5.4-mini` |
-| Anthropic | `claude-sonnet-5` |
-| Google | `gemini-3.8-flash` |
-| Meta | `llama-3.3-70b-instruct` |
-| xAI | `grok-4.6` |
-| DeepSeek | `deepseek-chat` |
-| Ollama | `llama3.3` |
+| Provider  | Default model            |
+| --------- | ------------------------ |
+| OpenAI    | `gpt-5.4-mini`           |
+| Anthropic | `claude-sonnet-5`        |
+| Google    | `gemini-3.8-flash`       |
+| Meta      | `llama-3.3-70b-instruct` |
+| xAI       | `grok-4.6`               |
+| DeepSeek  | `deepseek-chat`          |
+| Ollama    | `llama3.3`               |
 
 ### Complete Configuration Options
 
@@ -1339,7 +1340,8 @@ describe('Chatbot', () => {
 
 ---
 
-Guides for providers, streaming, and filters live in the [wiki](https://github.com/RumenDamyanov/npm-chatbot/wiki).
+Guides for providers, streaming, and filters live in the
+[wiki](https://github.com/RumenDamyanov/npm-chatbot/wiki).
 
 ## 🤝 Contributing
 
