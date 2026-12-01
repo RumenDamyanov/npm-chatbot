@@ -1,6 +1,6 @@
 # 🤖 npm-chatbot
 
-[![CI](https://github.com/RumenDamyanov/npm-chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/npm-chatbot/actions)
+[![CI](https://github.com/RumenDamyanov/npm-chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/npm-chatbot/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/RumenDamyanov/npm-chatbot/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/RumenDamyanov/npm-chatbot/actions/workflows/github-code-scanning/codeql)
 [![Dependabot](https://github.com/RumenDamyanov/npm-chatbot/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/RumenDamyanov/npm-chatbot/actions/workflows/dependabot/dependabot-updates)
 [![codecov](https://codecov.io/gh/RumenDamyanov/npm-chatbot/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/npm-chatbot)
@@ -22,8 +22,8 @@ chatbot library:
 - 🔷 **[go-chatbot](https://github.com/RumenDamyanov/go-chatbot)** - Go
   implementation
 
-All implementations share the same API design and features, making it easy to
-switch between languages or maintain consistency across polyglot projects.
+These are the chatbot packages for TypeScript, PHP, and Go. Check each
+package's own README for the methods it currently exposes.
 
 ---
 
@@ -754,43 +754,19 @@ app.listen(3000, () => {
 
 ## ⚙️ Configuration
 
-### Supported Models (October 2025)
+### Default models
 
-#### OpenAI Models
+These are the names the package uses when a config omits `model`. Older ids still work when you set them explicitly.
 
-| Model           | Status         | Use Case                                             |
-| --------------- | -------------- | ---------------------------------------------------- |
-| `gpt-4o`        | ✅ Recommended | Latest flagship model, best for complex tasks        |
-| `gpt-4o-mini`   | ✅ Recommended | Cost-effective, great for most use cases             |
-| `gpt-4-turbo`   | ✅ Supported   | High performance, large context window               |
-| `o1-preview`    | ✅ Supported   | Advanced reasoning model                             |
-| `o1-mini`       | ✅ Supported   | Faster reasoning model                               |
-| `gpt-4`         | ⚠️ Legacy      | Still supported, but consider upgrading              |
-| `gpt-3.5-turbo` | ❌ Deprecated  | Will be retired June 2025, use `gpt-4o-mini` instead |
-
-#### Anthropic Models
-
-| Model                        | Status         | Use Case                                              |
-| ---------------------------- | -------------- | ----------------------------------------------------- |
-| `claude-sonnet-4-5-20250929` | ✅ Recommended | Latest - smartest model for complex agents and coding |
-| `claude-haiku-4-5-20251001`  | ✅ Recommended | Fastest model with near-frontier intelligence         |
-| `claude-opus-4-1-20250805`   | ✅ Recommended | Exceptional model for specialized reasoning           |
-| `claude-3-5-sonnet-20241022` | ✅ Supported   | Previous generation (legacy)                          |
-| `claude-3-5-sonnet-20240620` | ⚠️ Legacy      | Consider upgrading to 4.5                             |
-| `claude-3-opus-20240229`     | ⚠️ Legacy      | Consider upgrading to 4.1                             |
-
-#### Google AI Models
-
-| Model                  | Status         | Use Case                           |
-| ---------------------- | -------------- | ---------------------------------- |
-| `gemini-2.0-flash-exp` | ✅ Recommended | Latest experimental model          |
-| `gemini-1.5-pro`       | ✅ Recommended | Production-ready, 2M token context |
-| `gemini-1.5-flash`     | ✅ Recommended | Fast and efficient                 |
-| `gemini-1.5-flash-8b`  | ✅ Supported   | Smallest, fastest, most affordable |
-| `gemini-pro`           | ⚠️ Legacy      | Consider upgrading to 1.5 or 2.0   |
-
-> **Note:** Model availability and naming may change. Check your provider's
-> documentation for the latest model names.
+| Provider | Default model |
+| --- | --- |
+| OpenAI | `gpt-5.4-mini` |
+| Anthropic | `claude-sonnet-5` |
+| Google | `gemini-3.8-flash` |
+| Meta | `llama-3.3-70b-instruct` |
+| xAI | `grok-4.6` |
+| DeepSeek | `deepseek-chat` |
+| Ollama | `llama3.3` |
 
 ### Complete Configuration Options
 
@@ -1362,6 +1338,8 @@ describe('Chatbot', () => {
 ```
 
 ---
+
+Guides for providers, streaming, and filters live in the [wiki](https://github.com/RumenDamyanov/npm-chatbot/wiki).
 
 ## 🤝 Contributing
 

@@ -49,7 +49,8 @@
     "prepublishOnly": "npm run validate && npm run build",
     "release": "npm version patch && npm publish",
     "release:minor": "npm version minor && npm publish",
-    "release:major": "npm version major && npm publish"
+    "release:major": "npm version major && npm publish",
+    "quality": "npm run typecheck && npm run lint && npm run test"
   },
   "keywords": [
     "chatbot",
