@@ -21,9 +21,17 @@ chatbot library:
   implementation
 - 🔷 **[go-chatbot](https://github.com/RumenDamyanov/go-chatbot)** - Go
   implementation
+- 🦀 **[rust-chatbot](https://github.com/RumenDamyanov/rust-chatbot)** - Rust
+  implementation
 
-These are the chatbot packages for TypeScript, PHP, and Go. Check each package's
+These are the chatbot packages for TypeScript, PHP, Go, and Rust. Check each package's
 own README for the methods it currently exposes.
+
+## 🔗 Recommended projects
+
+- 📰 [@rumenx/feed](https://github.com/RumenDamyanov/npm-feed) — RSS, Atom, and JSON Feed
+- 🔍 [@rumenx/seo](https://github.com/RumenDamyanov/npm-seo) — Meta tags and structured data
+- 🗺️ [@rumenx/sitemap](https://github.com/RumenDamyanov/npm-sitemap) — XML and text sitemaps
 
 ---
 
