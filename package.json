@@ -97,8 +97,8 @@
   },
   "homepage": "https://github.com/RumenDamyanov/npm-chatbot#readme",
   "funding": {
-    "type": "github",
-    "url": "https://github.com/sponsors/RumenDamyanov"
+    "type": "liberapay",
+    "url": "https://liberapay.com/RumenX"
   },
   "engines": {
     "node": "^22.23.4 || ^24.22.1 || ^26.12.1",
